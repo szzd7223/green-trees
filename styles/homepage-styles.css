@@ -1,0 +1,120 @@
+@font-face {
+  font-family: "Flood-Std-Regular";
+  src: url(../fonts/Flood-Std-Regular.otf);
+}
+
+.homepage-hero {
+  max-width: 375px;
+  min-height: 590px;
+  margin: 0 auto;
+  background: url("../assets/homepage-hero-bg.png") no-repeat center top;
+  background-size: 100% auto;
+  padding: 36px 32px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.hero-hashtag {
+  align-self: flex-start;
+  font-family: "Flood-Std-Regular";
+  font-size: 40px;
+  line-height: 44px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.issue-card {
+  position: relative;
+  background-color: #ffffff;
+  width: 100%;
+  padding: 52px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 44px;
+  box-sizing: border-box;
+}
+
+.badge {
+  background-color: #354463;
+  color: #ffffff;
+  width: 160px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: 0.56px;
+  text-transform: uppercase;
+}
+
+.issue-badge {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "Helevetica-Regular";
+}
+
+.issue-text {
+  font-size: 22px;
+  line-height: 28px;
+  font-family: "Helevetica-Bold";
+  color: #354463;
+  margin-bottom: 20px;
+}
+
+.issue-link {
+  font-size: 13px;
+  line-height: 18px;
+  color: #354463;
+  text-decoration: underline;
+  max-width: 248px;
+  text-align: center;
+  font-family: "Helevetica-Light";
+}
+
+.take-action-section {
+  position: relative;
+  max-width: 375px;
+  margin: 0 auto;
+  background-color: #c1f7d5;
+  padding: 60px 32px 40px;
+  font-family: "Helevetica-Regular";
+}
+
+.take-action-badge {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 28px;
+}
+
+.action-item h3 {
+  font-size: 18px;
+  line-height: 22px;
+  color: #354463;
+  margin-bottom: 6px;
+  font-family: "Helevetica-Bold";
+}
+
+.action-item p {
+  font-family: "Helevetica-Light";
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.14px;
+  color: #354463;
+}
