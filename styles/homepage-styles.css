@@ -3,6 +3,8 @@
   src: url(../fonts/Flood-Std-Regular.otf);
 }
 
+/* Hero Section */
+
 .homepage-hero {
   max-width: 375px;
   min-height: 590px;
@@ -117,4 +119,115 @@
   line-height: 20px;
   letter-spacing: -0.14px;
   color: #354463;
+}
+
+/* What we do Section */
+
+.what-we-do-section {
+  max-width: 375px;
+  height: auto;
+  background: #354463;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.what-we-do-badge {
+  width: 160px;
+  height: 40px;
+  background: #ffffff;
+  font-family: "Helevetica-Regular";
+  color: #354463;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 48px;
+  margin-bottom: 32px;
+}
+
+.mission-text {
+  width: 302px;
+  height: 134px;
+  font-family: "Helevetica-Bold";
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 28px;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.what-we-do-items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 84px;
+}
+
+.what-we-do-item-card {
+  width: 312px;
+  height: 415px;
+  background: #ffffff;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tree-planting-initiatives img {
+  width: 248px;
+  height: 176px;
+  position: absolute;
+  top: -48px;
+}
+
+.education-and-training img {
+  width: 248px;
+  height: 176px;
+  position: absolute;
+  top: -48px;
+}
+
+.advocacy-and-campaigning img {
+  width: 248px;
+  height: 176px;
+  position: absolute;
+  top: -48px;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 180px;
+  gap: 24px;
+}
+
+.card-content h1 {
+  width: auto;
+  font-family: "Helevetica-Bold";
+  color: #354463;
+  font-size: 18px;
+  text-align: center;
+}
+
+.card-content p {
+  width: auto;
+  font-family: "Helevetica-Light";
+  color: #354463;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.card-content button {
+  width: 152px;
+  height: 40px;
+  font-family: "Helevetica-Bold";
+  color: #354463;
+  background: #c1f7d5;
+  border: none;
+  border-radius: 100px;
 }
