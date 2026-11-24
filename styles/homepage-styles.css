@@ -765,4 +765,68 @@
     font-size: 15px;
     line-height: 20px;
   }
+
+  /* Stories Section */
+  .stories-section {
+    max-width: 768px;
+    height: auto;
+    margin-top: 60px;
+    padding-bottom: 80px;
+  }
+
+  .stories-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 0 0;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .stories-badge {
+    position: absolute;
+    top: 0;
+    left: 48px;
+  }
+
+  .stories-container img {
+    width: 440px;
+    height: 440px;
+    margin-left: 0;
+    display: block;
+  }
+
+  .stories-quote {
+    width: 548px;
+    height: auto;
+    min-height: 220px;
+    margin-top: -100px;
+    margin-left: auto;
+    padding: 64px;
+    box-sizing: border-box;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .stories-quote h2 {
+    width: 100%;
+    height: auto;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: left;
+  }
+
+  .stories-quote p {
+    width: 100%;
+    height: auto;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-align: left;
+  }
+
+  .stories-container button {
+    margin-top: 32px;
+    margin-left: 48px;
+  }
 }
