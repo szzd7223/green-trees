@@ -575,7 +575,7 @@
   }
 
   .issue-card {
-    max-width: 640px;
+    width: 640px;
     min-height: 308px;
     padding: 56px 40px 40px;
     align-items: flex-start;
@@ -611,6 +611,7 @@
   }
 
   .action-grid {
+    width: 640px;
     column-gap: 60px;
     row-gap: 36px;
   }
@@ -625,5 +626,79 @@
     font-size: 16px;
     line-height: 24px;
     max-width: 260px;
+  }
+
+  /* What We Do Section */
+  .what-we-do-section {
+    max-width: 768px;
+    padding: 60px 48px 80px;
+    align-items: flex-start;
+  }
+
+  .what-we-do-badge {
+    margin-top: 0;
+    margin-bottom: 32px;
+  }
+
+  .mission-text {
+    width: 100%;
+    max-width: 672px;
+    height: auto;
+    font-size: 32px;
+    line-height: 46px;
+    text-align: left;
+    margin-bottom: 72px;
+  }
+
+  .what-we-do-items {
+    width: 100%;
+    gap: 60px;
+    align-items: flex-end;
+  }
+
+  .what-we-do-item-card {
+    min-width: 640px;
+    height: auto;
+    min-height: 280px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 48px;
+  }
+
+  .tree-planting-initiatives img,
+  .education-and-training img,
+  .advocacy-and-campaigning img {
+    width: 270px;
+    height: 190px;
+    top: -40px;
+    left: 20px;
+  }
+
+  .card-content {
+    margin-top: 0;
+    align-items: flex-start;
+    gap: 16px;
+    text-align: left;
+  }
+
+  .card-content h1 {
+    width: 144px;
+    font-size: 20px;
+    line-height: 26px;
+    text-align: left;
+  }
+
+  .card-content p {
+    width: 246px;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: left;
+  }
+
+  .card-content button {
+    position: absolute;
+    left: 140px;
+    bottom: 64px;
   }
 }
