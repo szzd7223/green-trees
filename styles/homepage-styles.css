@@ -432,3 +432,83 @@
   font-size: 16px;
   color: #354463;
 }
+
+/* CTA section */
+
+.cta-section {
+  max-width: 375px;
+  margin: auto;
+  background: #354463;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding-top: 48px;
+}
+
+.cta-section h1 {
+  font-family: "Flood-Std-Regular";
+  color: #ffffff;
+  width: 312px;
+  height: 186px;
+  font-size: 44px;
+  line-height: 46px;
+  text-align: center;
+}
+
+.cta-section .container1,
+.cta-section .container2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 32px;
+  gap: 32px;
+}
+
+.cta-section .container1 .container-badge,
+.cta-section .container2 .container-badge {
+  position: absolute;
+  top: 10px;
+  width: 160px;
+  height: 40px;
+  background: #ffffff;
+  font-family: "Helevetica-Regular";
+  color: #354463;
+  font-size: 14px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cta-section .container1 h2,
+.cta-section .container2 h2 {
+  font-family: "Helevetica-Bold";
+  font-size: 22px;
+  line-height: 28px;
+  color: #ffffff;
+  text-align: center;
+  width: 313px;
+  height: 66px;
+}
+
+.cta-section .container1 p,
+.cta-section .container2 p {
+  font-family: "Helevetica-Light";
+  font-size: 14px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.cta-section .container1 button,
+.cta-section .container2 button {
+  width: 156px;
+  height: 40px;
+  background: #c1f7d5;
+  border: none;
+  border-radius: 100px;
+  font-family: "Helevetica-Bold";
+  font-size: 16px;
+  color: #354463;
+}
