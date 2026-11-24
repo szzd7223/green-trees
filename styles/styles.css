@@ -13,6 +13,13 @@
   src: url(../fonts/Helvetica-Light.ttf);
 }
 
+@font-face {
+  font-family: "Flood-Std-Regular";
+  src: url(../fonts/Flood-Std-Regular.otf);
+}
+
+/* Header */
+
 header {
   display: flex;
   flex-direction: column;
@@ -62,4 +69,85 @@ header {
   line-height: 22px;
   cursor: pointer;
   font-family: "Helevetica-Bold";
+}
+
+/* Footer */
+footer {
+  width: 375px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  margin: auto;
+  padding: 60px 32px 32px;
+  gap: 40px;
+}
+
+.footer-title {
+  font-family: "Helevetica-Bold";
+  font-size: 18px;
+  line-height: 22px;
+  color: #354463;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 94px;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.footer-contact h1 {
+  font-family: "Helevetica-Regular";
+  font-size: 11px;
+  color: #354463;
+}
+
+.footer-contact p {
+  font-family: "Helevetica-Light";
+  font-size: 14px;
+  color: #354463;
+}
+
+.footer-follow-us h1,
+.footer-learn-more h1 {
+  font-family: "Helevetica-Regular";
+  font-size: 11px;
+  color: #354463;
+}
+
+.footer-follow-us,
+.footer-learn-more {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.footer-follow-us ul,
+.footer-learn-more ul {
+  font-family: "Helevetica-Light";
+  font-size: 14px;
+  color: #354463;
+  text-decoration: underline;
+}
+
+.footer-hashtag-container {
+  grid-column: 1 / 3;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.footer-hashtag {
+  font-family: "Flood-Std-Regular";
+  font-size: 44px;
+  line-height: 46px;
+  color: #354463;
+  text-align: right;
+  width: 181px;
 }
