@@ -237,7 +237,7 @@
 
 .climate-change-is-a-hunger-issue-section {
   max-width: 375px;
-  min-height: 1008px;
+  min-height: 1000px;
   margin: 0 auto;
   background: url("../assets/climate-change-is-a-hunger-issue.png");
   background-size: 100% auto;
@@ -245,10 +245,11 @@
   display: flex;
   flex-direction: column;
   align-items: left;
-  padding: 42px 32px 28px;
+  padding: 32px;
+  gap: 36px;
 }
 
-.climate-change-is-a-hunger-issue-section .main-text {
+.climate-change-is-a-hunger-issue-section .header-container .main-text {
   font-family: "Flood-Std-Regular";
   font-size: 42px;
   line-height: 44px;
@@ -258,7 +259,7 @@
   color: white;
 }
 
-.climate-change-is-a-hunger-issue-section button {
+.climate-change-is-a-hunger-issue-section .header-container button {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -297,7 +298,7 @@
 .did-you-know-card {
   background: white;
   width: 312px;
-  height: 150px;
+  height: 140px;
   display: grid;
   grid-template-columns: 3fr 1fr;
   grid-template-rows: auto 1fr;
@@ -355,4 +356,79 @@
 .did-you-know-card .facebook-icon img {
   width: 16px;
   height: 16px;
+}
+
+/* Storeis Section */
+
+.stories-section {
+  max-width: 375px;
+  height: 840px;
+  background: white;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.stories-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 32px;
+}
+
+.stories-badge {
+  position: absolute;
+  top: 10px;
+  width: 160px;
+  height: 40px;
+  background: #354463;
+  font-family: "Helevetica-Regular";
+  color: #ffffff;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stories-quote {
+  width: 312px;
+  height: 296px;
+  background: #354463;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.stories-quote h2 {
+  width: 252px;
+  height: 203px;
+  font-family: "Helevetica-Bold";
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 26px;
+  text-align: center;
+}
+
+.stories-quote p {
+  width: 248px;
+  height: 18px;
+  font-family: "Helevetica-Regular";
+  font-size: 11px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.stories-container button {
+  width: 156px;
+  height: 40px;
+  background-color: #c1f7d5;
+  border: none;
+  border-radius: 100px;
+  font-family: "Helevetica-Bold";
+  font-size: 16px;
+  color: #354463;
 }
