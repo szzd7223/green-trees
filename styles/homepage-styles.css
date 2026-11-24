@@ -701,4 +701,68 @@
     left: 140px;
     bottom: 64px;
   }
+
+  /* Climate change is a hunger issue section */
+  .climate-change-is-a-hunger-issue-section {
+    max-width: 768px;
+    min-height: 820px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 60px 40px 60px;
+    gap: 24px;
+    background: url("../assets/climate-change-is-a-hunger-issue-tablet.png")
+      no-repeat center top;
+    background-size: cover;
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+    width: 193px;
+    flex-shrink: 0;
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container .main-text {
+    width: auto;
+    height: auto;
+    font-size: 46px;
+    line-height: 50px;
+    text-transform: uppercase;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know {
+    margin-top: 0;
+    align-items: stretch;
+    width: 380px;
+    gap: 28px;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
+    left: 32px;
+    top: -20px;
+  }
+
+  .did-you-know-card {
+    width: 100%;
+    height: auto;
+    min-height: 120px;
+    padding: 40px 24px 40px;
+    box-sizing: border-box;
+    column-gap: 16px;
+    row-gap: 8px;
+  }
+
+  .did-you-know-card h1 {
+    font-size: 26px;
+    line-height: 30px;
+    margin-top: 0;
+  }
+
+  .did-you-know-card p {
+    font-size: 15px;
+    line-height: 20px;
+  }
 }
