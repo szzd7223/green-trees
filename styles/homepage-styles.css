@@ -735,7 +735,7 @@
     padding: 60px 40px 60px;
     gap: 24px;
     background: url("../assets/climate-change-is-a-hunger-issue-tablet.png")
-      no-repeat center top;
+      no-repeat center center;
     background-size: cover;
   }
 
@@ -1092,5 +1092,114 @@
   .card-content button {
     position: static;
     margin-top: auto;
+  }
+
+  /* .climate-change-is-a-hunger-issue-section */
+  .climate-change-is-a-hunger-issue-section {
+    max-width: 100vw;
+    min-height: 0;
+    background-image: url("../assets/climate-change-is-a-hunger-issue-desktop.png");
+    background-position: center center;
+    background-size: cover;
+    padding: clamp(80px, 8vw, 128px) max(40px, calc((100% - 1120px) / 2));
+    gap: clamp(32px, 6vw, 96px);
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container {
+    width: 100%;
+    max-width: 448px;
+    gap: 40px;
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container .main-text {
+    font-size: clamp(48px, 5vw, 72px);
+    line-height: 1.05;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know {
+    width: 100%;
+    max-width: 544px;
+    gap: 32px;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
+    left: 64px;
+  }
+
+  .did-you-know-card {
+    padding: clamp(36px, 4vw, 56px) clamp(32px, 4vw, 64px);
+    min-height: 224px;
+    row-gap: 12px;
+  }
+
+  .did-you-know-card h1 {
+    font-size: clamp(28px, 3vw, 44px);
+    line-height: 1.2;
+  }
+
+  .did-you-know-card p {
+    font-size: clamp(16px, 1.4vw, 20px);
+    line-height: 1.5;
+  }
+
+  /* Stories Section */
+  .stories-section {
+    max-width: 100vw;
+    margin-top: 0;
+    padding: 100px max(40px, calc((100% - 1120px) / 2));
+  }
+
+  .stories-container {
+    max-width: 1120px;
+    padding: 0;
+    display: grid;
+    /* Column 2 (64px) is the overlap zone between the quote box and image */
+    grid-template-columns: 1fr 64px 1.05fr;
+    grid-template-rows: 1fr auto;
+    align-items: center;
+  }
+
+  .stories-container picture {
+    grid-column: 2 / 4;
+    grid-row: 1 / 3;
+  }
+
+  .stories-container img {
+    width: 100%;
+    height: clamp(440px, 40vw, 568px);
+    object-fit: cover;
+  }
+
+  .stories-badge {
+    grid-column: 2 / 4;
+    grid-row: 1 / 2;
+    position: relative;
+    top: -20px;
+    left: 64px;
+    z-index: 3;
+    justify-self: start;
+    align-self: start;
+  }
+
+  .stories-quote {
+    grid-column: 1 / 3; /* spans into the 64px overlap column */
+    grid-row: 1 / 2;
+    width: 100%;
+    min-height: 0;
+    margin: 56px 0 0 0;
+    padding: clamp(36px, 4vw, 64px);
+    z-index: 2;
+  }
+
+  .stories-quote h2 {
+    font-size: clamp(20px, 2vw, 28px);
+    line-height: 1.35;
+  }
+
+  .stories-container button {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    margin: 32px 0 0 0; /* overrides margin-left: 48px from 768px */
+    justify-self: start;
   }
 }
