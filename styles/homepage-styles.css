@@ -167,14 +167,15 @@
 }
 
 .what-we-do-item-card {
-  width: 312px;
-  height: 415px;
+  min-width: 312px;
+  min-height: 415px;
   background: #ffffff;
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   margin-bottom: 28px;
+  padding: 0 28px;
 }
 
 .tree-planting-initiatives img {
@@ -528,7 +529,7 @@
   align-items: center;
   justify-content: center;
   margin: auto;
-  padding: 32px;
+  padding: 0px 48px;
   gap: 20px;
 }
 
@@ -536,23 +537,27 @@
   color: #354463;
   font-family: "Helevetica-Bold";
   font-size: 20px;
+  max-width: 322px;
+  align-self: flex-start;
 }
 
 .subscribe-section .input-container {
   display: flex;
+  width: 100%;
   gap: 20px;
 }
 
 .subscribe-section .input-container input {
   display: flex;
-  width: 192px;
+  min-width: 192px;
   height: 40px;
   background: #ffffff;
   font-family: "Helevetica-Light";
   font-size: 14px;
   border: none;
   border-radius: 100px;
-  text-align: center;
+  padding: 0px 16px;
+  text-align: left;
 }
 
 .subscribe-section .input-container button {
@@ -568,8 +573,11 @@
 
 /* Tablet Layout (768px and up) */
 @media (min-width: 768px) {
+  /* Hero section */
+
   .homepage-hero {
-    max-width: 768px;
+    width: 100%;
+    max-width: 1024px;
     min-height: 688px;
     background: url("../assets/homepage-hero-bg-tablet.png") no-repeat center
       top;
@@ -584,7 +592,8 @@
   }
 
   .issue-card {
-    width: 640px;
+    width: 100%;
+    max-width: 1024px;
     min-height: 308px;
     padding: 56px 40px 40px;
     align-items: flex-start;
@@ -615,12 +624,14 @@
 
   /* Take Action Section */
   .take-action-section {
-    max-width: 768px;
+    width: 100%;
+    max-width: 1024px;
     padding: 64px 60px 64px;
   }
 
   .action-grid {
-    width: 640px;
+    width: 100%;
+    max-width: 1024px;
     column-gap: 60px;
     row-gap: 36px;
   }
@@ -638,8 +649,10 @@
   }
 
   /* What We Do Section */
+
   .what-we-do-section {
-    max-width: 768px;
+    width: 100%;
+    max-width: 1024px;
     padding: 60px 48px 80px;
     align-items: flex-start;
   }
@@ -662,11 +675,11 @@
   .what-we-do-items {
     width: 100%;
     gap: 60px;
-    align-items: flex-end;
+    align-items: center;
   }
 
   .what-we-do-item-card {
-    min-width: 640px;
+    width: 100%;
     height: auto;
     min-height: 280px;
     position: relative;
@@ -678,7 +691,7 @@
   .tree-planting-initiatives img,
   .education-and-training img,
   .advocacy-and-campaigning img {
-    width: 270px;
+    min-width: 270px;
     height: 190px;
     top: -40px;
     left: 20px;
@@ -713,7 +726,8 @@
 
   /* Climate change is a hunger issue section */
   .climate-change-is-a-hunger-issue-section {
-    max-width: 768px;
+    width: 100%;
+    max-width: 1024px;
     min-height: 820px;
     flex-direction: row;
     justify-content: space-between;
@@ -777,7 +791,8 @@
 
   /* Stories Section */
   .stories-section {
-    max-width: 768px;
+    width: 100%;
+    max-width: 1024px;
     height: auto;
     margin-top: 60px;
     padding-bottom: 80px;
@@ -841,7 +856,8 @@
 
   /* CTA section */
   .cta-section {
-    max-width: 768px;
+    width: 100%;
+    max-width: 1024px;
     padding: 60px;
     align-items: flex-start;
     gap: 48px;
@@ -941,5 +957,21 @@
     grid-row: 1 / 5;
     width: 288px;
     height: 288px;
+  }
+
+  /* Subscribe section */
+
+  .subscribe-section {
+    width: 100%;
+    max-width: 1024px;
+  }
+
+  .subscribe-section h1 {
+    max-width: 448px;
+  }
+
+  .input-container input {
+    width: 70%;
+    max-width: 1024px;
   }
 }
