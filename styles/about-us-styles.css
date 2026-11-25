@@ -1,0 +1,111 @@
+/* Subscribe section */
+
+/* Phone Layout */
+.subscribe-section {
+  background: #c1f7d5;
+  width: 100%;
+  max-width: 768px;
+  min-height: 216px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 0px 48px;
+  gap: 20px;
+}
+
+.subscribe-section h1 {
+  color: #354463;
+  font-family: "Helevetica-Bold";
+  font-size: 20px;
+  max-width: 322px;
+  align-self: flex-start;
+}
+
+.subscribe-section .input-container {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+}
+
+.subscribe-section .input-container input {
+  display: flex;
+  min-width: 192px;
+  height: 40px;
+  background: #ffffff;
+  font-family: "Helevetica-Light";
+  font-size: 14px;
+  border: none;
+  border-radius: 100px;
+  padding: 0px 16px;
+  text-align: left;
+}
+
+.subscribe-section .input-container button {
+  background: #354463;
+  width: 112px;
+  height: 40px;
+  border: none;
+  border-radius: 100px;
+  font-family: "Helevetica-Bold";
+  font-size: 16px;
+  color: #c1f7d5;
+}
+
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .subscribe-section {
+    width: 100%;
+    max-width: 1024px;
+  }
+
+  .subscribe-section h1 {
+    max-width: 448px;
+  }
+
+  .input-container input {
+    width: 70%;
+    max-width: 1024px;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .subscribe-section {
+    max-width: 100vw;
+    min-height: 208px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 64px max(40px, calc((100% - 1120px) / 2));
+    gap: 32px;
+  }
+
+  .subscribe-section h1 {
+    max-width: 600px;
+    font-size: clamp(22px, 2vw, 28px);
+    line-height: 1.3;
+    align-self: center; /* overrides flex-start from mobile */
+  }
+
+  .subscribe-section .input-container {
+    flex: 1;
+    max-width: 544px;
+    gap: 24px;
+  }
+
+  .subscribe-section .input-container input {
+    flex: 1;
+    width: 100%;
+    height: 48px;
+    padding: 0 24px;
+    font-size: 16px;
+  }
+
+  .subscribe-section .input-container button {
+    width: 160px;
+    height: 48px;
+    flex-shrink: 0;
+  }
+}
