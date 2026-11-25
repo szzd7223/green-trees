@@ -979,6 +979,8 @@
 /* Dektop Layout (1024px and up) */
 
 @media (min-width: 1024px) {
+  /* Hero Sectiion */
+
   .homepage-hero {
     background-image: url("../assets/homepage-hero-bg-desktop.png");
     background-position: center center;
@@ -1012,5 +1014,20 @@
     font-size: clamp(48px, 5vw, 72px);
     line-height: 1.1;
     flex-shrink: 0;
+  }
+
+  /* Take action section */
+
+  .take-action-section {
+    max-width: 100vw;
+    width: 100%;
+    padding: 64px clamp(40px, 8vw, 160px);
+  }
+
+  .action-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: clamp(24px, 4vw, 56px);
   }
 }
