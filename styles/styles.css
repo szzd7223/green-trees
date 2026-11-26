@@ -39,7 +39,7 @@ header {
 .header-title {
   font-family: "Helevetica-Bold";
   padding-top: 16px;
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 22px;
   color: #354463;
 }
@@ -52,7 +52,7 @@ header {
 
 .header-nav ul li {
   font-family: "Helevetica-Light";
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 20px;
   font-weight: 300;
   letter-spacing: -0.14px;
@@ -66,7 +66,7 @@ header {
   color: #354463;
   border: none;
   border-radius: 100px;
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 22px;
   cursor: pointer;
   font-family: "Helevetica-Bold";
@@ -157,7 +157,7 @@ footer {
 
 .footer-title {
   font-family: "Helevetica-Bold";
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 22px;
   color: #354463;
   display: flex;
@@ -176,20 +176,20 @@ footer {
 
 .footer-contact h1 {
   font-family: "Helevetica-Regular";
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #354463;
 }
 
 .footer-contact p {
   font-family: "Helevetica-Light";
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #354463;
 }
 
 .footer-follow-us h1,
 .footer-learn-more h1 {
   font-family: "Helevetica-Regular";
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #354463;
 }
 
@@ -205,7 +205,7 @@ footer {
 .footer-follow-us ul,
 .footer-learn-more ul {
   font-family: "Helevetica-Light";
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #354463;
   text-decoration: underline;
 }
@@ -218,7 +218,7 @@ footer {
 
 .footer-hashtag {
   font-family: "Flood-Std-Regular";
-  font-size: 44px;
+  font-size: 2.75rem;
   line-height: 46px;
   color: #354463;
   text-align: right;
