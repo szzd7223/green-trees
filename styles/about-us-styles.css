@@ -6,7 +6,7 @@
   max-width: 768px;
   min-height: 600px;
   margin: 0 auto;
-  background: url(../assets/about-us-hero-mobile.png) no-repeat center top;
+  background: url(../assets/about-us-hero-mobile.webp) no-repeat center top;
   background-size: cover;
 }
 
@@ -62,7 +62,7 @@
     width: 100%;
     max-width: 1024px;
     min-height: 600px;
-    background-image: url(../assets/about-us-hero-tablet.png);
+    background-image: url(../assets/about-us-hero-tablet.webp);
   }
 
   .hero-container {
@@ -89,7 +89,7 @@
   .hero-section {
     max-width: 100%;
     min-height: 0;
-    background-image: url(../assets/about-us-hero-desktop.png);
+    background-image: url(../assets/about-us-hero-desktop.webp);
   }
 
   .hero-container {
@@ -382,7 +382,7 @@
   width: 100%;
   max-width: 768px;
   margin: 0 auto;
-  background: #354463 url(../assets/about-us-our-impact-bg.png) no-repeat center
+  background: #354463 url(../assets/about-us-our-impact-bg.webp) no-repeat center
     center;
   background-size: cover;
 }
@@ -446,7 +446,7 @@
 @media (min-width: 768px) {
   .our-impact {
     max-width: 1024px;
-    background-image: url(../assets/about-us-our-impact-bg-tablet.png);
+    background-image: url(../assets/about-us-our-impact-bg-tablet.webp);
   }
 
   .our-impact-container {
@@ -477,7 +477,7 @@
 @media (min-width: 1024px) {
   .our-impact {
     max-width: 100%;
-    background-image: url(../assets/about-us-our-impact-bg-desktop.png);
+    background-image: url(../assets/about-us-our-impact-bg-desktop.webp);
   }
 
   .our-impact-container {
