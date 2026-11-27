@@ -382,8 +382,8 @@
   width: 100%;
   max-width: 768px;
   margin: 0 auto;
-  background: #354463 url(../assets/about-us-our-impact-bg.webp) no-repeat center
-    center;
+  background: #354463 url(../assets/about-us-our-impact-bg.webp) no-repeat
+    center center;
   background-size: cover;
 }
 
@@ -665,13 +665,12 @@
 
   .take-action-container {
     align-items: flex-start;
-    padding: 64px 0 72px 72px;
+    padding: 64px 72px 72px;
     gap: 40px;
   }
 
   .take-action-header {
     justify-content: space-between;
-    padding-right: 72px;
     gap: 24px;
   }
 
@@ -717,11 +716,11 @@
   }
 
   .take-action-container {
-    padding: 80px 0 96px max(40px, calc((100% - 1120px) / 2));
+    padding: 80px max(40px, calc((100% - 1120px) / 2)) 96px;
   }
 
   .take-action-header {
-    padding-right: max(40px, calc((100% - 1120px) / 2));
+    padding-right: 0;
   }
 
   .take-action-title {
@@ -786,6 +785,7 @@
   border-radius: 100px;
   font-family: "Helevetica-Bold";
   font-size: 16px;
+  padding: 0 12px;
   color: #c1f7d5;
 }
 

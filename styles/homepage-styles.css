@@ -1154,7 +1154,6 @@
     max-width: 1120px;
     padding: 0;
     display: grid;
-    /* Column 2 (64px) is the overlap zone between the quote box and image */
     grid-template-columns: 1fr 64px 1.05fr;
     grid-template-rows: 1fr auto;
     align-items: center;
@@ -1183,7 +1182,7 @@
   }
 
   .stories-quote {
-    grid-column: 1 / 3; /* spans into the 64px overlap column */
+    grid-column: 1 / 3;
     grid-row: 1 / 2;
     width: 100%;
     min-height: 0;
@@ -1261,7 +1260,7 @@
     max-width: 600px;
     font-size: clamp(1.375rem, 2vw, 1.75rem);
     line-height: 1.3;
-    align-self: center; /* overrides flex-start from mobile */
+    align-self: center;
   }
 
   .subscribe-section .input-container {
