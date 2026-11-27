@@ -346,9 +346,9 @@
   border: none;
   border-radius: 100%;
   grid-column: 2 / 3;
-  grid-row: 2 / 3; /* Row 2 */
-  justify-self: end; /* Push to the right edge */
-  align-self: center; /* Vertically center with the paragraph */
+  grid-row: 2 / 3;
+  justify-self: end;
+  align-self: center;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -599,10 +599,6 @@
     padding: 56px 56px;
     align-items: flex-start;
     text-align: left;
-    /* margin-top: 120px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 20px; */
   }
 
   .issue-badge {
@@ -922,7 +918,6 @@
     margin-top: 8px;
   }
 
-  /* Container 2: reversed (text on left, image on right) */
   .cta-section .container2 .container-badge {
     position: static;
     grid-column: 1 / 2;
@@ -1199,7 +1194,7 @@
   .stories-container button {
     grid-column: 1 / 2;
     grid-row: 2 / 3;
-    margin: 32px 0 0 0; /* overrides margin-left: 48px from 768px */
+    margin: 32px 0 0 0;
     justify-self: start;
   }
 

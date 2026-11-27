@@ -1,186 +1,203 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Green Trees - Donation</title>
-    <link rel="stylesheet" href="styles/reset.css" />
-    <link rel="stylesheet" href="styles/donation-styles.css" />
-  </head>
-  <body>
-    <header>
-      <a href="index.html" class="header-title">The Green Trees Initiative</a>
-    </header>
-    <main>
-      <div class="main-container">
-        <h1 class="main-title">Give HOPE to those Who need It most</h1>
-        <form class="form-container">
-          <div class="your-info-form">
-            <h2 class="form-section-title">Your information</h2>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Green Trees - Donation</title>
+        <link rel="stylesheet" href="styles/reset.css" />
+        <link rel="stylesheet" href="styles/donation-styles.css" />
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="header-title"
+                >The Green Trees Initiative</a
+            >
+        </header>
+        <main>
+            <div class="main-container">
+                <h1 class="main-title">Give HOPE to those Who need It most</h1>
+                <form class="form-container">
+                    <div class="your-info-form">
+                        <h2 class="form-section-title">Your information</h2>
 
-            <div class="form-row two-col">
-              <div class="form-group">
-                <label for="first-name">FIRST NAME</label>
-                <input
-                  type="text"
-                  id="first-name"
-                  name="firstName"
-                  placeholder="First name"
-                />
-              </div>
+                        <div class="form-row two-col">
+                            <div class="form-group">
+                                <label for="first-name">FIRST NAME</label>
+                                <input
+                                    type="text"
+                                    id="first-name"
+                                    name="firstName"
+                                    placeholder="First name"
+                                />
+                            </div>
 
-              <div class="form-group">
-                <label for="last-name">LAST NAME</label>
-                <input
-                  type="text"
-                  id="last-name"
-                  name="lastName"
-                  placeholder="Last name"
-                />
-              </div>
+                            <div class="form-group">
+                                <label for="last-name">LAST NAME</label>
+                                <input
+                                    type="text"
+                                    id="last-name"
+                                    name="lastName"
+                                    placeholder="Last name"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="street-address">STREET ADDRESS</label>
+                            <input
+                                type="text"
+                                id="street-address"
+                                name="streetAddress"
+                                placeholder="Street address"
+                            />
+                        </div>
+
+                        <div class="form-row three-col">
+                            <div class="form-group">
+                                <label for="city">CITY</label>
+                                <input
+                                    type="text"
+                                    id="city"
+                                    name="city"
+                                    placeholder="City name"
+                                />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="state">STATE</label>
+                                <select id="state" name="state">
+                                    <option value="AL">AL</option>
+                                    <option value="AK">AK</option>
+                                    <option value="AZ">AZ</option>
+                                    <option value="CA">CA</option>
+                                    <option value="NY">NY</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="zip-code">ZIP CODE</label>
+                                <input
+                                    type="text"
+                                    id="zip-code"
+                                    name="zipCode"
+                                    placeholder="Zip"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">EMAIL ADDRESS</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Email address"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="payment-info-form">
+                        <h2 class="form-section-title">Payment information</h2>
+
+                        <div class="form-group">
+                            <label for="card-number">CREDIT CARD NUMBER</label>
+                            <input
+                                type="text"
+                                id="card-number"
+                                name="cardNumber"
+                                placeholder="Credit card number"
+                            />
+                        </div>
+
+                        <div class="form-row payment-row">
+                            <div class="form-group">
+                                <label for="exp-month">EXPIRATION DATE</label>
+                                <div class="exp-inputs">
+                                    <input
+                                        type="text"
+                                        id="exp-month"
+                                        name="expMonth"
+                                        placeholder="MM"
+                                        aria-label="Expiration month"
+                                    />
+                                    <input
+                                        type="text"
+                                        id="exp-year"
+                                        name="expYear"
+                                        placeholder="YYYY"
+                                        aria-label="Expiration year"
+                                    />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cvc">SECURITY CODE</label>
+                                <input
+                                    type="text"
+                                    id="cvc"
+                                    name="cvc"
+                                    placeholder="CVC"
+                                />
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="form-text">
+                        Click the button to confirm your donation of $10,
+                        recurring monthly.
+                    </p>
+
+                    <div class="form-actions">
+                        <button type="submit" class="process-payment-button">
+                            Process Payment
+                        </button>
+                        <a href="index.html" class="back-button">Go back</a>
+                    </div>
+                </form>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-title">The Green Trees Initiative</div>
+
+            <div class="footer-contact">
+                <h1>CONTACT US</h1>
+                <p>
+                    123 Anywhere St. Cityname, NY 11206 (123) 456-7890
+                    contact@npo.org
+                </p>
             </div>
 
-            <div class="form-group">
-              <label for="street-address">STREET ADDRESS</label>
-              <input
-                type="text"
-                id="street-address"
-                name="streetAddress"
-                placeholder="Street address"
-              />
+            <div class="footer-follow-us">
+                <h1>FOLLOW US</h1>
+                <ul>
+                    <li class="facebook"><a href="">Facebook</a></li>
+                    <li class="twitter"><a href="">Twitter</a></li>
+                    <li class="instagram"><a href="">Instragram</a></li>
+                    <li class="medium"><a href="">Medium</a></li>
+                </ul>
             </div>
 
-            <div class="form-row three-col">
-              <div class="form-group">
-                <label for="city">CITY</label>
-                <input
-                  type="text"
-                  id="city"
-                  name="city"
-                  placeholder="City name"
-                />
-              </div>
-
-              <div class="form-group">
-                <label for="state">STATE</label>
-                <select id="state" name="state">
-                  <option value="AL">AL</option>
-                  <option value="AK">AK</option>
-                  <option value="AZ">AZ</option>
-                  <option value="CA">CA</option>
-                  <option value="NY">NY</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="zip-code">ZIP CODE</label>
-                <input
-                  type="text"
-                  id="zip-code"
-                  name="zipCode"
-                  placeholder="Zip"
-                />
-              </div>
+            <div class="footer-learn-more">
+                <h1>LEARN MORE</h1>
+                <ul>
+                    <li class="the-issue">
+                        <a href="about-us.html">The issue</a>
+                    </li>
+                    <li class="how-we-help">
+                        <a href="index.html#what-we-do">How we help</a>
+                    </li>
+                    <li class="get-involved">
+                        <a href="donation.html">Get involved</a>
+                    </li>
+                    <li class="latest-news">
+                        <a href="index.html#latest-news">Latest news</a>
+                    </li>
+                </ul>
             </div>
 
-            <div class="form-group">
-              <label for="email">EMAIL ADDRESS</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Email address"
-              />
+            <div class="footer-hashtag-container">
+                <h1 class="footer-hashtag">#stop climate change</h1>
             </div>
-          </div>
-
-          <div class="payment-info-form">
-            <h2 class="form-section-title">Payment information</h2>
-
-            <div class="form-group">
-              <label for="card-number">CREDIT CARD NUMBER</label>
-              <input
-                type="text"
-                id="card-number"
-                name="cardNumber"
-                placeholder="Credit card number"
-              />
-            </div>
-
-            <div class="form-row payment-row">
-              <div class="form-group">
-                <label for="exp-month">EXPIRATION DATE</label>
-                <div class="exp-inputs">
-                  <input
-                    type="text"
-                    id="exp-month"
-                    name="expMonth"
-                    placeholder="MM"
-                    aria-label="Expiration month"
-                  />
-                  <input
-                    type="text"
-                    id="exp-year"
-                    name="expYear"
-                    placeholder="YYYY"
-                    aria-label="Expiration year"
-                  />
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="cvc">SECURITY CODE</label>
-                <input type="text" id="cvc" name="cvc" placeholder="CVC" />
-              </div>
-            </div>
-          </div>
-
-          <p class="form-text">
-            Click the button to confirm your donation of $10, recurring monthly.
-          </p>
-
-          <div class="form-actions">
-            <button type="submit" class="process-payment-button">
-              Process Payment
-            </button>
-            <a href="index.html" class="back-button">Go back</a>
-          </div>
-        </form>
-      </div>
-    </main>
-    <footer>
-      <div class="footer-title">The Green Trees Initiative</div>
-
-      <div class="footer-contact">
-        <h1>CONTACT US</h1>
-        <p>
-          123 Anywhere St. Cityname, NY 11206 (123) 456-7890 contact@npo.org
-        </p>
-      </div>
-
-      <div class="footer-follow-us">
-        <h1>FOLLOW US</h1>
-        <ul>
-          <li class="facebook"><a href="">Facebook</a></li>
-          <li class="twitter"><a href="">Twitter</a></li>
-          <li class="instagram"><a href="">Instragram</a></li>
-          <li class="medium"><a href="">Medium</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-learn-more">
-        <h1>LEARN MORE</h1>
-        <ul>
-          <li class="the-issue"><a href="about-us.html">The issue</a></li>
-          <li class="how-we-help"><a href="index.html#what-we-do">How we help</a></li>
-          <li class="get-involved"><a href="donation.html">Get involved</a></li>
-          <li class="latest-news"><a href="index.html#latest-news">Latest news</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-hashtag-container">
-        <h1 class="footer-hashtag">#stop climate change</h1>
-      </div>
-    </footer>
-  </body>
+        </footer>
+    </body>
 </html>
