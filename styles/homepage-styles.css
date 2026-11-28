@@ -1,13 +1,14 @@
 /* Hero Section */
 
+/* Phone Layout */
 .homepage-hero {
   width: 100%;
   max-width: 768px;
-  min-height: 590px;
+  min-height: 36.875rem;
   margin: 0 auto;
   background: url("../assets/homepage-hero-bg.webp") no-repeat center top;
   background-size: 100% auto;
-  padding: 36px 32px 0;
+  padding: 2.25rem 2rem 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -19,7 +20,7 @@
   align-self: flex-start;
   font-family: "Flood-Std-Regular";
   font-size: 2.5rem;
-  line-height: 44px;
+  line-height: 1.1;
   color: #ffffff;
   text-transform: uppercase;
 }
@@ -28,33 +29,33 @@
   position: relative;
   background-color: #ffffff;
   width: 100%;
-  padding: 52px 20px 24px;
+  padding: 3.25rem 1.25rem 1.5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   margin-top: auto;
-  margin-bottom: 44px;
+  margin-bottom: 2.75rem;
   box-sizing: border-box;
 }
 
 .badge {
   background-color: #354463;
   color: #ffffff;
-  width: 160px;
-  height: 40px;
+  width: 10rem;
+  height: 2.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 0.875rem;
-  line-height: 17px;
-  letter-spacing: 0.56px;
+  line-height: 1.21;
+  letter-spacing: 0.035rem;
   text-transform: uppercase;
 }
 
 .issue-badge {
   position: absolute;
-  top: -20px;
+  top: -1.25rem;
   left: 50%;
   transform: translateX(-50%);
   font-family: "Helevetica-Regular";
@@ -62,37 +63,122 @@
 
 .issue-text {
   font-size: 1.375rem;
-  line-height: 28px;
+  line-height: 1.27;
   font-family: "Helevetica-Bold";
   color: #354463;
-  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
 }
 
 .issue-link {
   font-size: 0.8125rem;
-  line-height: 18px;
+  line-height: 1.38;
   color: #354463;
   text-decoration: underline;
-  max-width: 248px;
+  max-width: 15.5rem;
   text-align: center;
   font-family: "Helevetica-Light";
 }
 
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .homepage-hero {
+    width: 100%;
+    max-width: 1024px;
+    min-height: 43rem;
+    background: url("../assets/homepage-hero-bg-tablet.webp") no-repeat center
+      top;
+    background-size: cover;
+    padding: 2.5rem;
+    align-items: flex-start;
+  }
+
+  .hero-hashtag {
+    font-size: 2.75rem;
+    line-height: 1.09;
+  }
+
+  .issue-card {
+    width: 100%;
+    max-width: 1024px;
+    min-height: 19.25rem;
+    padding: 3.5rem 3.5rem;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .issue-badge {
+    left: 2.5rem;
+    transform: none;
+  }
+
+  .issue-text {
+    font-size: 2.25rem;
+    line-height: 1.28;
+    margin-bottom: 1.5rem;
+  }
+
+  .issue-link {
+    max-width: none;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.38;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .homepage-hero {
+    background-image: url("../assets/homepage-hero-bg-desktop.webp");
+    background-position: center center;
+    background-size: cover;
+    max-width: 100%;
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: clamp(5rem, 8vw, 8rem) clamp(2.5rem, 10vw, 10rem);
+    gap: clamp(2rem, 8vw, 7.5rem);
+  }
+
+  .issue-card {
+    width: 100%;
+    max-width: 34rem;
+    min-height: 26rem;
+    padding: 3.5rem 3rem;
+    gap: 2rem;
+    margin: 0;
+  }
+
+  .issue-card .issue-text {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.2;
+  }
+
+  .hero-hashtag {
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    flex-shrink: 0;
+  }
+}
+
 /* Take Action Section */
 
+/* Phone Layout */
 .take-action-section {
   position: relative;
   width: 100%;
   max-width: 768px;
   margin: 0 auto;
   background-color: #c1f7d5;
-  padding: 60px 32px 40px;
+  padding: 3.75rem 2rem 2.5rem;
   font-family: "Helevetica-Regular";
 }
 
 .take-action-badge {
   position: absolute;
-  top: -20px;
+  top: -1.25rem;
   left: 50%;
   transform: translateX(-50%);
 }
@@ -100,28 +186,73 @@
 .action-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  column-gap: 20px;
-  row-gap: 28px;
+  column-gap: 1.25rem;
+  row-gap: 1.75rem;
 }
 
 .action-item h3 {
   font-size: 1.125rem;
-  line-height: 22px;
+  line-height: 1.22;
   color: #354463;
-  margin-bottom: 6px;
+  margin-bottom: 0.375rem;
   font-family: "Helevetica-Bold";
 }
 
 .action-item p {
   font-family: "Helevetica-Light";
   font-size: 0.875rem;
-  line-height: 20px;
-  letter-spacing: -0.14px;
+  line-height: 1.43;
+  letter-spacing: -0.0088rem;
   color: #354463;
+}
+
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .take-action-section {
+    width: 100%;
+    max-width: 1024px;
+    padding: 4rem 3.75rem 4rem;
+  }
+
+  .action-grid {
+    width: 100%;
+    max-width: 1024px;
+    column-gap: 3.75rem;
+    row-gap: 2.25rem;
+  }
+
+  .action-item h3 {
+    font-size: 1.375rem;
+    line-height: 1.27;
+    margin-bottom: 0.75rem;
+  }
+
+  .action-item p {
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 16.25rem;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .take-action-section {
+    max-width: 100%;
+    width: 100%;
+    padding: 4rem clamp(2.5rem, 8vw, 10rem);
+  }
+
+  .action-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  }
 }
 
 /* What we do Section */
 
+/* Phone Layout */
 .what-we-do-section {
   width: 100%;
   max-width: 768px;
@@ -131,12 +262,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 32px;
+  padding: 2rem;
 }
 
 .what-we-do-badge {
-  width: 160px;
-  height: 40px;
+  width: 10rem;
+  height: 2.5rem;
   background: #ffffff;
   font-family: "Helevetica-Regular";
   color: #354463;
@@ -144,17 +275,17 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 48px;
-  margin-bottom: 32px;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
 }
 
 .mission-text {
-  min-width: 302px;
-  min-height: 134px;
+  min-width: 18.875rem;
+  min-height: 8.375rem;
   font-family: "Helevetica-Bold";
   color: #ffffff;
   font-size: 1.375rem;
-  line-height: 28px;
+  line-height: 1.27;
   text-align: center;
   margin-bottom: 8vh;
 }
@@ -163,48 +294,48 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 84px;
+  gap: 5.25rem;
 }
 
 .what-we-do-item-card {
-  min-width: 312px;
-  min-height: 415px;
+  min-width: 19.5rem;
+  min-height: 25.9375rem;
   background: #ffffff;
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 28px;
-  padding: 0 28px;
+  margin-bottom: 1.75rem;
+  padding: 0 1.75rem;
 }
 
 .tree-planting-initiatives img {
-  width: 248px;
-  height: 176px;
+  width: 15.5rem;
+  height: 11rem;
   position: absolute;
-  top: -48px;
+  top: -3rem;
 }
 
 .education-and-training img {
-  width: 248px;
-  height: 176px;
+  width: 15.5rem;
+  height: 11rem;
   position: absolute;
-  top: -48px;
+  top: -3rem;
 }
 
 .advocacy-and-campaigning img {
-  width: 248px;
-  height: 176px;
+  width: 15.5rem;
+  height: 11rem;
   position: absolute;
-  top: -48px;
+  top: -3rem;
 }
 
 .card-content {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 180px;
-  gap: 24px;
+  margin-top: 11.25rem;
+  gap: 1.5rem;
 }
 
 .card-content h1 {
@@ -220,13 +351,13 @@
   font-family: "Helevetica-Light";
   color: #354463;
   font-size: 0.875rem;
-  line-height: 20px;
+  line-height: 1.43;
   text-align: center;
 }
 
 .card-content button {
-  width: 152px;
-  height: 40px;
+  width: 9.5rem;
+  height: 2.5rem;
   font-family: "Helevetica-Bold";
   color: #354463;
   background: #c1f7d5;
@@ -234,30 +365,174 @@
   border-radius: 100px;
 }
 
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .what-we-do-section {
+    width: 100%;
+    max-width: 1024px;
+    padding: 3.75rem 3rem 5rem;
+    align-items: flex-start;
+  }
+
+  .what-we-do-badge {
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+
+  .mission-text {
+    width: 100%;
+    max-width: 42rem;
+    height: auto;
+    font-size: 2rem;
+    line-height: 1.44;
+    text-align: left;
+    margin-bottom: 4.5rem;
+  }
+
+  .what-we-do-items {
+    width: 100%;
+    gap: 3.75rem;
+    align-items: center;
+  }
+
+  .what-we-do-item-card {
+    width: 100%;
+    height: auto;
+    min-height: 17.5rem;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 3rem;
+  }
+
+  .tree-planting-initiatives img,
+  .education-and-training img,
+  .advocacy-and-campaigning img {
+    min-width: 16.875rem;
+    height: 11.875rem;
+    top: -2.5rem;
+    left: 1.25rem;
+  }
+
+  .card-content {
+    margin-top: 0;
+    align-items: flex-start;
+    gap: 1rem;
+    text-align: left;
+  }
+
+  .card-content h1 {
+    width: 9rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    text-align: left;
+  }
+
+  .card-content p {
+    width: 15.375rem;
+    font-size: 0.875rem;
+    line-height: 1.71;
+    text-align: left;
+  }
+
+  .card-content button {
+    position: absolute;
+    left: 8.75rem;
+    bottom: 4rem;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .what-we-do-section {
+    max-width: 100%;
+    padding: 5rem max(2.5rem, calc((100% - 1120px) / 2)) 6.25rem;
+    align-items: flex-start;
+  }
+
+  .mission-text {
+    max-width: 1120px;
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    line-height: 1.25;
+    margin-bottom: 6.25rem;
+  }
+
+  .what-we-do-items {
+    max-width: 1120px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: stretch;
+  }
+
+  .what-we-do-item-card {
+    min-width: 0;
+    min-height: 27.5rem;
+    align-items: flex-start;
+    padding: 0 2rem 2.25rem;
+    margin-bottom: 0;
+  }
+
+  .tree-planting-initiatives img,
+  .education-and-training img,
+  .advocacy-and-campaigning img {
+    width: 100%;
+    min-width: 0;
+    height: 13.125rem;
+    object-fit: cover;
+    top: -2rem;
+    left: 2rem;
+  }
+
+  .card-content {
+    flex: 1;
+    margin-top: 12.8125rem;
+    gap: 1rem;
+  }
+
+  .card-content h1 {
+    width: 100%;
+    font-size: 1.625rem;
+    line-height: 1.23;
+  }
+
+  .card-content p {
+    width: 100%;
+    font-size: 0.9375rem;
+    line-height: 1.47;
+  }
+
+  .card-content button {
+    position: static;
+    margin-top: auto;
+  }
+}
+
 /* Climate change is a hunger issue section */
 
+/* Phone Layout */
 .climate-change-is-a-hunger-issue-section {
   width: 100%;
   max-width: 768px;
-  min-height: 1000px;
+  min-height: 62.5rem;
   margin: 0 auto;
   background: url("../assets/climate-change-is-a-hunger-issue.webp");
   background-size: 100% auto;
   position: relative;
   display: flex;
   flex-direction: column;
-  align-items: left;
-  padding: 32px;
-  gap: 36px;
+  align-items: flex-start;
+  padding: 2rem;
+  gap: 2.25rem;
 }
 
 .climate-change-is-a-hunger-issue-section .header-container .main-text {
   font-family: "Flood-Std-Regular";
   font-size: 2.625rem;
-  line-height: 44px;
+  line-height: 1.05;
   text-align: left;
-  width: 280px;
-  height: 192px;
+  width: 17.5rem;
+  height: 12rem;
   color: white;
 }
 
@@ -270,22 +545,22 @@
   border-radius: 100px;
   font-family: "Helevetica-Bold";
   font-size: 0.875rem;
-  width: 152px;
-  height: 40px;
+  width: 9.5rem;
+  height: 2.5rem;
 }
 
 .climate-change-is-a-hunger-issue-section .did-you-know {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 48px;
+  margin-top: 3rem;
   position: relative;
-  gap: 20px;
+  gap: 1.25rem;
 }
 
 .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
-  width: 160px;
-  height: 40px;
+  width: 10rem;
+  height: 2.5rem;
   background: #354463;
   font-family: "Helevetica-Regular";
   color: white;
@@ -294,21 +569,21 @@
   justify-content: center;
   font-size: 0.875rem;
   position: absolute;
-  top: -28px;
+  top: -1.75rem;
 }
 
 .did-you-know-card {
   background: white;
-  width: 312px;
-  height: 140px;
+  width: 19.5rem;
+  height: 8.75rem;
   display: grid;
   grid-template-columns: 3fr 1fr;
   grid-template-rows: auto 1fr;
-  padding: 20px;
+  padding: 1.25rem;
 }
 
 .did-you-know-card h1 {
-  margin-top: 12px;
+  margin-top: 0.75rem;
   font-family: "Helevetica-Bold";
   font-size: 1.375rem;
   color: #354463;
@@ -326,8 +601,8 @@
 
 .did-you-know-card .twitter-icon {
   background: #c1f7d5;
-  width: 32px;
-  height: 32px;
+  width: 2rem;
+  height: 2rem;
   border: none;
   border-radius: 100%;
   grid-column: 2 / 3;
@@ -341,8 +616,8 @@
 
 .did-you-know-card .facebook-icon {
   background: #c1f7d5;
-  width: 32px;
-  height: 32px;
+  width: 2rem;
+  height: 2rem;
   border: none;
   border-radius: 100%;
   grid-column: 2 / 3;
@@ -356,19 +631,137 @@
 
 .did-you-know-card .twitter-icon img,
 .did-you-know-card .facebook-icon img {
-  width: 16px;
-  height: 16px;
+  width: 1rem;
+  height: 1rem;
 }
 
-/* Storeis Section */
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .climate-change-is-a-hunger-issue-section {
+    width: 100%;
+    max-width: 1024px;
+    min-height: 51.25rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 3.75rem 2.5rem 3.75rem;
+    gap: 1.5rem;
+    background: url("../assets/climate-change-is-a-hunger-issue-tablet.webp")
+      no-repeat center center;
+    background-size: cover;
+  }
 
+  .climate-change-is-a-hunger-issue-section .header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.25rem;
+    width: 12.0625rem;
+    flex-shrink: 0;
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container .main-text {
+    width: auto;
+    height: auto;
+    font-size: 2.875rem;
+    line-height: 1.09;
+    text-transform: uppercase;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know {
+    margin-top: 0;
+    align-items: stretch;
+    width: 23.75rem;
+    gap: 1.75rem;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
+    left: 2rem;
+    top: -1.25rem;
+  }
+
+  .did-you-know-card {
+    width: 100%;
+    height: auto;
+    min-height: 7.5rem;
+    padding: 2.5rem 1.5rem 2.5rem;
+    box-sizing: border-box;
+    column-gap: 1rem;
+    row-gap: 0.5rem;
+  }
+
+  .did-you-know-card h1 {
+    font-size: 1.625rem;
+    line-height: 1.15;
+    margin-top: 0;
+  }
+
+  .did-you-know-card p {
+    font-size: 0.9375rem;
+    line-height: 1.33;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .climate-change-is-a-hunger-issue-section {
+    max-width: 100%;
+    min-height: 0;
+    background-image: url("../assets/climate-change-is-a-hunger-issue-desktop.webp");
+    background-position: center center;
+    background-size: cover;
+    padding: clamp(5rem, 8vw, 8rem) max(2.5rem, calc((100% - 1120px) / 2));
+    gap: clamp(2rem, 6vw, 6rem);
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container {
+    width: 100%;
+    max-width: 28rem;
+    gap: 2.5rem;
+  }
+
+  .climate-change-is-a-hunger-issue-section .header-container .main-text {
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    line-height: 1.05;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know {
+    width: 100%;
+    max-width: 34rem;
+    gap: 2rem;
+  }
+
+  .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
+    left: 4rem;
+  }
+
+  .did-you-know-card {
+    padding: clamp(2.25rem, 4vw, 3.5rem) clamp(2rem, 4vw, 4rem);
+    min-height: 14rem;
+    row-gap: 0.75rem;
+  }
+
+  .did-you-know-card h1 {
+    font-size: clamp(1.75rem, 3vw, 2.75rem);
+    line-height: 1.2;
+  }
+
+  .did-you-know-card p {
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.5;
+  }
+}
+
+/* Stories Section */
+
+/* Phone Layout */
 .stories-section {
   width: 100%;
   max-width: 768px;
-  min-height: 840px;
+  min-height: 52.5rem;
   background: white;
   margin: auto;
-  padding: 32px;
+  padding: 2rem;
 }
 
 .stories-container {
@@ -377,15 +770,15 @@
   position: relative;
   justify-content: center;
   align-items: center;
-  gap: 32px;
-  padding: 32px 0px;
+  gap: 2rem;
+  padding: 2rem 0;
 }
 
 .stories-badge {
   position: absolute;
-  top: 10px;
-  width: 160px;
-  height: 40px;
+  top: 0.625rem;
+  width: 10rem;
+  height: 2.5rem;
   background: #354463;
   font-family: "Helevetica-Regular";
   color: #ffffff;
@@ -396,29 +789,29 @@
 }
 
 .stories-quote {
-  width: 312px;
-  height: 296px;
+  width: 19.5rem;
+  height: 18.5rem;
   background: #354463;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 1.25rem;
 }
 
 .stories-quote h2 {
-  width: 252px;
-  height: 203px;
+  width: 15.75rem;
+  height: 12.6875rem;
   font-family: "Helevetica-Bold";
   color: #ffffff;
   font-size: 1.25rem;
-  line-height: 26px;
+  line-height: 1.3;
   text-align: center;
 }
 
 .stories-quote p {
-  width: 248px;
-  height: 18px;
+  width: 15.5rem;
+  height: 1.125rem;
   font-family: "Helevetica-Regular";
   font-size: 0.6875rem;
   text-align: center;
@@ -426,8 +819,8 @@
 }
 
 .stories-container button {
-  width: 156px;
-  height: 40px;
+  width: 9.75rem;
+  height: 2.5rem;
   background-color: #c1f7d5;
   border: none;
   border-radius: 100px;
@@ -436,8 +829,138 @@
   color: #354463;
 }
 
+/* Tablet Layout */
+@media (min-width: 768px) {
+  .stories-section {
+    width: 100%;
+    max-width: 1024px;
+    height: auto;
+    margin-top: 3.75rem;
+    padding-bottom: 5rem;
+  }
+
+  .stories-container {
+    max-width: 37.5rem;
+    margin: 0 auto;
+    padding: 1.25rem 0 0;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .stories-badge {
+    position: absolute;
+    top: 0;
+    left: 3rem;
+  }
+
+  .stories-container img {
+    width: 27.5rem;
+    height: 27.5rem;
+    margin-left: 0;
+    display: block;
+  }
+
+  .stories-quote {
+    width: 34.25rem;
+    height: auto;
+    min-height: 13.75rem;
+    margin-top: -6.25rem;
+    margin-left: auto;
+    padding: 4rem;
+    box-sizing: border-box;
+    align-items: flex-start;
+    gap: 1.25rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .stories-quote h2 {
+    width: 100%;
+    height: auto;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  .stories-quote p {
+    width: 100%;
+    height: auto;
+    font-size: 0.75rem;
+    letter-spacing: 0.0312rem;
+    text-align: left;
+  }
+
+  .stories-container button {
+    margin-top: 2rem;
+    margin-left: 3rem;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .stories-section {
+    max-width: 100%;
+    margin-top: 0;
+    padding: 6.25rem max(2.5rem, calc((100% - 1120px) / 2));
+  }
+
+  .stories-container {
+    max-width: 1120px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 4rem 1.05fr;
+    grid-template-rows: 1fr auto;
+    align-items: center;
+  }
+
+  .stories-container picture {
+    grid-column: 2 / 4;
+    grid-row: 1 / 3;
+  }
+
+  .stories-container img {
+    width: 100%;
+    height: clamp(27.5rem, 40vw, 35.5rem);
+    object-fit: cover;
+  }
+
+  .stories-badge {
+    grid-column: 2 / 4;
+    grid-row: 1 / 2;
+    position: relative;
+    top: -1.25rem;
+    left: 4rem;
+    z-index: 3;
+    justify-self: start;
+    align-self: start;
+  }
+
+  .stories-quote {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    width: 100%;
+    min-height: 0;
+    margin: 3.5rem 0 0 0;
+    padding: clamp(2.25rem, 4vw, 4rem);
+    z-index: 2;
+  }
+
+  .stories-quote h2 {
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    line-height: 1.35;
+  }
+
+  .stories-container button {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    margin: 2rem 0 0 0;
+    justify-self: start;
+  }
+}
+
 /* CTA section */
 
+/* Phone Layout */
 .cta-section {
   width: 100%;
   max-width: 768px;
@@ -446,17 +969,17 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 32px;
-  padding-top: 48px;
+  gap: 2rem;
+  padding-top: 3rem;
 }
 
 .cta-section h1 {
   font-family: "Flood-Std-Regular";
   color: #ffffff;
-  width: 312px;
-  height: 186px;
+  width: 19.5rem;
+  height: 11.625rem;
   font-size: 2.75rem;
-  line-height: 46px;
+  line-height: 1.05;
   text-align: center;
 }
 
@@ -466,16 +989,16 @@
   flex-direction: column;
   align-items: center;
   position: relative;
-  padding: 32px;
-  gap: 32px;
+  padding: 2rem;
+  gap: 2rem;
 }
 
 .cta-section .container1 .container-badge,
 .cta-section .container2 .container-badge {
   position: absolute;
-  top: 10px;
-  width: 160px;
-  height: 40px;
+  top: 0.625rem;
+  width: 10rem;
+  height: 2.5rem;
   background: #ffffff;
   font-family: "Helevetica-Regular";
   color: #354463;
@@ -490,11 +1013,11 @@
 .cta-section .container2 h2 {
   font-family: "Helevetica-Bold";
   font-size: 1.375rem;
-  line-height: 28px;
+  line-height: 1.27;
   color: #ffffff;
   text-align: center;
-  width: 313px;
-  height: 66px;
+  width: 19.5625rem;
+  height: 4.125rem;
 }
 
 .cta-section .container1 p,
@@ -507,8 +1030,8 @@
 
 .cta-section .container1 button,
 .cta-section .container2 button {
-  width: 156px;
-  height: 40px;
+  width: 9.75rem;
+  height: 2.5rem;
   background: #c1f7d5;
   border: none;
   border-radius: 100px;
@@ -517,355 +1040,22 @@
   color: #354463;
 }
 
-/* Subscribe section */
-
-.subscribe-section {
-  background: #c1f7d5;
-  width: 100%;
-  max-width: 768px;
-  min-height: 216px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin: auto;
-  padding: 0px 48px;
-  gap: 20px;
-}
-
-.subscribe-section h1 {
-  color: #354463;
-  font-family: "Helevetica-Bold";
-  font-size: 1.25rem;
-  max-width: 322px;
-  align-self: flex-start;
-}
-
-.subscribe-section .input-container {
-  display: flex;
-  width: 100%;
-  gap: 20px;
-}
-
-.subscribe-section .input-container input {
-  display: flex;
-  min-width: 192px;
-  height: 40px;
-  background: #ffffff;
-  font-family: "Helevetica-Light";
-  font-size: 0.875rem;
-  border: none;
-  border-radius: 100px;
-  padding: 0px 16px;
-  text-align: left;
-}
-
-.subscribe-section .input-container button {
-  background: #354463;
-  width: 112px;
-  height: 40px;
-  border: none;
-  border-radius: 100px;
-  font-family: "Helevetica-Bold";
-  padding: 0 12px;
-  font-size: 1rem;
-  color: #c1f7d5;
-}
-
-/* Tablet Layout (768px and up) */
+/* Tablet Layout */
 @media (min-width: 768px) {
-  /* Hero section */
-
-  .homepage-hero {
-    width: 100%;
-    max-width: 1024px;
-    min-height: 688px;
-    background: url("../assets/homepage-hero-bg-tablet.webp") no-repeat center
-      top;
-    background-size: cover;
-    padding: 40px;
-    align-items: flex-start;
-  }
-
-  .hero-hashtag {
-    font-size: 2.75rem;
-    line-height: 48px;
-  }
-
-  .issue-card {
-    width: 100%;
-    max-width: 1024px;
-    min-height: 308px;
-    padding: 56px 56px;
-    align-items: flex-start;
-    text-align: left;
-  }
-
-  .issue-badge {
-    left: 40px;
-    transform: none;
-  }
-
-  .issue-text {
-    font-size: 2.25rem;
-    line-height: 46px;
-    margin-bottom: 24px;
-  }
-
-  .issue-link {
-    max-width: none;
-    text-align: left;
-    font-size: 1rem;
-    line-height: 22px;
-  }
-
-  /* Take Action Section */
-  .take-action-section {
-    width: 100%;
-    max-width: 1024px;
-    padding: 64px 60px 64px;
-  }
-
-  .action-grid {
-    width: 100%;
-    max-width: 1024px;
-    column-gap: 60px;
-    row-gap: 36px;
-  }
-
-  .action-item h3 {
-    font-size: 1.375rem;
-    line-height: 28px;
-    margin-bottom: 12px;
-  }
-
-  .action-item p {
-    font-size: 1rem;
-    line-height: 24px;
-    max-width: 260px;
-  }
-
-  /* What We Do Section */
-
-  .what-we-do-section {
-    width: 100%;
-    max-width: 1024px;
-    padding: 60px 48px 80px;
-    align-items: flex-start;
-  }
-
-  .what-we-do-badge {
-    margin-top: 0;
-    margin-bottom: 32px;
-  }
-
-  .mission-text {
-    width: 100%;
-    max-width: 672px;
-    height: auto;
-    font-size: 2rem;
-    line-height: 46px;
-    text-align: left;
-    margin-bottom: 72px;
-  }
-
-  .what-we-do-items {
-    width: 100%;
-    gap: 60px;
-    align-items: center;
-  }
-
-  .what-we-do-item-card {
-    width: 100%;
-    height: auto;
-    min-height: 280px;
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-    padding: 48px;
-  }
-
-  .tree-planting-initiatives img,
-  .education-and-training img,
-  .advocacy-and-campaigning img {
-    min-width: 270px;
-    height: 190px;
-    top: -40px;
-    left: 20px;
-  }
-
-  .card-content {
-    margin-top: 0;
-    align-items: flex-start;
-    gap: 16px;
-    text-align: left;
-  }
-
-  .card-content h1 {
-    width: 144px;
-    font-size: 1.25rem;
-    line-height: 26px;
-    text-align: left;
-  }
-
-  .card-content p {
-    width: 246px;
-    font-size: 0.875rem;
-    line-height: 24px;
-    text-align: left;
-  }
-
-  .card-content button {
-    position: absolute;
-    left: 140px;
-    bottom: 64px;
-  }
-
-  /* Climate change is a hunger issue section */
-  .climate-change-is-a-hunger-issue-section {
-    width: 100%;
-    max-width: 1024px;
-    min-height: 820px;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 60px 40px 60px;
-    gap: 24px;
-    background: url("../assets/climate-change-is-a-hunger-issue-tablet.webp")
-      no-repeat center center;
-    background-size: cover;
-  }
-
-  .climate-change-is-a-hunger-issue-section .header-container {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 36px;
-    width: 193px;
-    flex-shrink: 0;
-  }
-
-  .climate-change-is-a-hunger-issue-section .header-container .main-text {
-    width: auto;
-    height: auto;
-    font-size: 2.875rem;
-    line-height: 50px;
-    text-transform: uppercase;
-  }
-
-  .climate-change-is-a-hunger-issue-section .did-you-know {
-    margin-top: 0;
-    align-items: stretch;
-    width: 380px;
-    gap: 28px;
-  }
-
-  .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
-    left: 32px;
-    top: -20px;
-  }
-
-  .did-you-know-card {
-    width: 100%;
-    height: auto;
-    min-height: 120px;
-    padding: 40px 24px 40px;
-    box-sizing: border-box;
-    column-gap: 16px;
-    row-gap: 8px;
-  }
-
-  .did-you-know-card h1 {
-    font-size: 1.625rem;
-    line-height: 30px;
-    margin-top: 0;
-  }
-
-  .did-you-know-card p {
-    font-size: 0.9375rem;
-    line-height: 20px;
-  }
-
-  /* Stories Section */
-  .stories-section {
-    width: 100%;
-    max-width: 1024px;
-    height: auto;
-    margin-top: 60px;
-    padding-bottom: 80px;
-  }
-
-  .stories-container {
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 20px 0 0;
-    align-items: flex-start;
-    gap: 0;
-  }
-
-  .stories-badge {
-    position: absolute;
-    top: 0;
-    left: 48px;
-  }
-
-  .stories-container img {
-    width: 440px;
-    height: 440px;
-    margin-left: 0;
-    display: block;
-  }
-
-  .stories-quote {
-    width: 548px;
-    height: auto;
-    min-height: 220px;
-    margin-top: -100px;
-    margin-left: auto;
-    padding: 64px;
-    box-sizing: border-box;
-    align-items: flex-start;
-    gap: 20px;
-    position: relative;
-    z-index: 2;
-  }
-
-  .stories-quote h2 {
-    width: 100%;
-    height: auto;
-    font-size: 1.25rem;
-    line-height: 28px;
-    text-align: left;
-  }
-
-  .stories-quote p {
-    width: 100%;
-    height: auto;
-    font-size: 0.75rem;
-    letter-spacing: 0.5px;
-    text-align: left;
-  }
-
-  .stories-container button {
-    margin-top: 32px;
-    margin-left: 48px;
-  }
-
-  /* CTA section */
   .cta-section {
     width: 100%;
     max-width: 1024px;
-    padding: 60px;
+    padding: 3.75rem;
     align-items: flex-start;
-    gap: 48px;
+    gap: 3rem;
   }
 
   .cta-section h1 {
     width: 100%;
-    max-width: 560px;
+    max-width: 35rem;
     height: auto;
     font-size: 2.75rem;
-    line-height: 48px;
+    line-height: 1.09;
     text-align: left;
   }
 
@@ -875,8 +1065,8 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto auto auto auto;
-    column-gap: 48px;
-    row-gap: 32px;
+    column-gap: 3rem;
+    row-gap: 2rem;
     padding: 0;
     align-items: start;
   }
@@ -884,8 +1074,8 @@
   .cta-section .container1 img {
     grid-column: 1 / 2;
     grid-row: 1 / 5;
-    width: 288px;
-    height: 288px;
+    width: 18rem;
+    height: 18rem;
   }
 
   .cta-section .container1 .container-badge {
@@ -901,7 +1091,7 @@
     height: auto;
     text-align: left;
     font-size: 1.5rem;
-    line-height: 30px;
+    line-height: 1.25;
   }
 
   .cta-section .container1 p {
@@ -909,13 +1099,13 @@
     grid-row: 3 / 4;
     text-align: left;
     font-size: 0.875rem;
-    line-height: 22px;
+    line-height: 1.57;
   }
 
   .cta-section .container1 button {
     grid-column: 2 / 3;
     grid-row: 4 / 5;
-    margin-top: 8px;
+    margin-top: 0.5rem;
   }
 
   .cta-section .container2 .container-badge {
@@ -931,7 +1121,7 @@
     height: auto;
     text-align: left;
     font-size: 1.5rem;
-    line-height: 30px;
+    line-height: 1.25;
   }
 
   .cta-section .container2 p {
@@ -939,274 +1129,33 @@
     grid-row: 3 / 4;
     text-align: left;
     font-size: 0.875rem;
-    line-height: 22px;
+    line-height: 1.57;
   }
 
   .cta-section .container2 button {
     grid-column: 1 / 2;
     grid-row: 4 / 5;
-    margin-top: 8px;
+    margin-top: 0.5rem;
   }
 
   .cta-section .container2 img {
     grid-column: 2 / 3;
     grid-row: 1 / 5;
-    width: 288px;
-    height: 288px;
-  }
-
-  /* Subscribe section */
-
-  .subscribe-section {
-    width: 100%;
-    max-width: 1024px;
-  }
-
-  .subscribe-section h1 {
-    max-width: 448px;
-  }
-
-  .input-container input {
-    width: 70%;
-    max-width: 1024px;
+    width: 18rem;
+    height: 18rem;
   }
 }
 
-/* Dektop Layout (1024px and up) */
-
+/* Desktop Layout */
 @media (min-width: 1024px) {
-  /* Hero Sectiion */
-
-  .homepage-hero {
-    background-image: url("../assets/homepage-hero-bg-desktop.webp");
-    background-position: center center;
-    background-size: cover;
-    max-width: 100vw;
-    width: 100%;
-    min-height: 0;
-    display: flex;
-    flex-direction: row-reverse;
-    justify-content: flex-end;
-    align-items: flex-end;
-    padding: clamp(80px, 8vw, 128px) clamp(40px, 10vw, 160px);
-    gap: clamp(32px, 8vw, 120px);
-  }
-
-  .issue-card {
-    width: 100%;
-    max-width: 544px;
-    min-height: 416px;
-    padding: 56px 48px;
-    gap: 32px;
-    margin: 0;
-  }
-
-  .issue-card .issue-text {
-    font-size: clamp(2rem, 4vw, 2.75rem);
-    line-height: 1.2;
-  }
-
-  .hero-hashtag {
-    font-size: clamp(3rem, 5vw, 4.5rem);
-    line-height: 1.1;
-    flex-shrink: 0;
-  }
-
-  /* Take action section */
-
-  .take-action-section {
-    max-width: 100vw;
-    width: 100%;
-    padding: 64px clamp(40px, 8vw, 160px);
-  }
-
-  .action-grid {
-    max-width: 1120px;
-    margin: 0 auto;
-    grid-template-columns: repeat(4, 1fr);
-    column-gap: clamp(24px, 4vw, 56px);
-  }
-
-  /* What we do section */
-
-  .what-we-do-section {
-    max-width: 100vw;
-    padding: 80px max(40px, calc((100% - 1120px) / 2)) 100px;
-    align-items: flex-start;
-  }
-
-  .mission-text {
-    max-width: 1120px;
-    font-size: clamp(2rem, 3vw, 2.75rem);
-    line-height: 1.25;
-    margin-bottom: 100px;
-  }
-
-  .what-we-do-items {
-    max-width: 1120px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: clamp(32px, 5vw, 64px);
-    align-items: stretch;
-  }
-
-  .what-we-do-item-card {
-    min-width: 0;
-    min-height: 440px;
-    align-items: flex-start;
-    padding: 0 32px 36px;
-    margin-bottom: 0;
-  }
-
-  .tree-planting-initiatives img,
-  .education-and-training img,
-  .advocacy-and-campaigning img {
-    width: 100%;
-    min-width: 0;
-    height: 210px;
-    object-fit: cover;
-    top: -32px;
-    left: 32px;
-  }
-
-  .card-content {
-    flex: 1;
-    margin-top: 205px;
-    gap: 16px;
-  }
-
-  .card-content h1 {
-    width: 100%;
-    font-size: 1.625rem;
-    line-height: 32px;
-  }
-  .card-content p {
-    width: 100%;
-    font-size: 0.9375rem;
-    line-height: 22px;
-  }
-  .card-content button {
-    position: static;
-    margin-top: auto;
-  }
-
-  /* .climate-change-is-a-hunger-issue-section */
-  .climate-change-is-a-hunger-issue-section {
-    max-width: 100vw;
-    min-height: 0;
-    background-image: url("../assets/climate-change-is-a-hunger-issue-desktop.webp");
-    background-position: center center;
-    background-size: cover;
-    padding: clamp(80px, 8vw, 128px) max(40px, calc((100% - 1120px) / 2));
-    gap: clamp(32px, 6vw, 96px);
-  }
-
-  .climate-change-is-a-hunger-issue-section .header-container {
-    width: 100%;
-    max-width: 448px;
-    gap: 40px;
-  }
-
-  .climate-change-is-a-hunger-issue-section .header-container .main-text {
-    font-size: clamp(3rem, 5vw, 4.5rem);
-    line-height: 1.05;
-  }
-
-  .climate-change-is-a-hunger-issue-section .did-you-know {
-    width: 100%;
-    max-width: 544px;
-    gap: 32px;
-  }
-
-  .climate-change-is-a-hunger-issue-section .did-you-know .did-you-know-badge {
-    left: 64px;
-  }
-
-  .did-you-know-card {
-    padding: clamp(36px, 4vw, 56px) clamp(32px, 4vw, 64px);
-    min-height: 224px;
-    row-gap: 12px;
-  }
-
-  .did-you-know-card h1 {
-    font-size: clamp(1.75rem, 3vw, 2.75rem);
-    line-height: 1.2;
-  }
-
-  .did-you-know-card p {
-    font-size: clamp(1rem, 1.4vw, 1.25rem);
-    line-height: 1.5;
-  }
-
-  /* Stories Section */
-  .stories-section {
-    max-width: 100vw;
-    margin-top: 0;
-    padding: 100px max(40px, calc((100% - 1120px) / 2));
-  }
-
-  .stories-container {
-    max-width: 1120px;
-    padding: 0;
-    display: grid;
-    grid-template-columns: 1fr 64px 1.05fr;
-    grid-template-rows: 1fr auto;
-    align-items: center;
-  }
-
-  .stories-container picture {
-    grid-column: 2 / 4;
-    grid-row: 1 / 3;
-  }
-
-  .stories-container img {
-    width: 100%;
-    height: clamp(440px, 40vw, 568px);
-    object-fit: cover;
-  }
-
-  .stories-badge {
-    grid-column: 2 / 4;
-    grid-row: 1 / 2;
-    position: relative;
-    top: -20px;
-    left: 64px;
-    z-index: 3;
-    justify-self: start;
-    align-self: start;
-  }
-
-  .stories-quote {
-    grid-column: 1 / 3;
-    grid-row: 1 / 2;
-    width: 100%;
-    min-height: 0;
-    margin: 56px 0 0 0;
-    padding: clamp(36px, 4vw, 64px);
-    z-index: 2;
-  }
-
-  .stories-quote h2 {
-    font-size: clamp(1.25rem, 2vw, 1.75rem);
-    line-height: 1.35;
-  }
-
-  .stories-container button {
-    grid-column: 1 / 2;
-    grid-row: 2 / 3;
-    margin: 32px 0 0 0;
-    justify-self: start;
-  }
-
-  /* CTA section */
   .cta-section {
-    max-width: 100vw;
-    padding: 100px max(40px, calc((100% - 1120px) / 2));
-    gap: 80px;
+    max-width: 100%;
+    padding: 6.25rem max(2.5rem, calc((100% - 1120px) / 2));
+    gap: 5rem;
   }
 
   .cta-section h1 {
-    max-width: 900px;
+    max-width: 56.25rem;
     font-size: clamp(2.75rem, 5vw, 4.5rem);
     line-height: 1.05;
   }
@@ -1214,8 +1163,8 @@
   .cta-section .container1,
   .cta-section .container2 {
     max-width: 1120px;
-    column-gap: clamp(48px, 6vw, 96px);
-    row-gap: 24px;
+    column-gap: clamp(3rem, 6vw, 6rem);
+    row-gap: 1.5rem;
     align-items: center;
   }
 
@@ -1237,22 +1186,97 @@
   .cta-section .container2 p {
     font-size: clamp(1rem, 1.4vw, 1.25rem);
     line-height: 1.5;
-    max-width: 448px;
+    max-width: 28rem;
   }
+}
 
-  /* Subscribe section */
+/* Subscribe section */
+
+/* Phone Layout */
+.subscribe-section {
+  background: #c1f7d5;
+  width: 100%;
+  max-width: 768px;
+  min-height: 13.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 0 3rem;
+  gap: 1.25rem;
+}
+
+.subscribe-section h1 {
+  color: #354463;
+  font-family: "Helevetica-Bold";
+  font-size: 1.25rem;
+  max-width: 20.125rem;
+  align-self: flex-start;
+}
+
+.subscribe-section .input-container {
+  display: flex;
+  width: 100%;
+  gap: 1.25rem;
+}
+
+.subscribe-section .input-container input {
+  display: flex;
+  min-width: 12rem;
+  height: 2.5rem;
+  background: #ffffff;
+  font-family: "Helevetica-Light";
+  font-size: 0.875rem;
+  border: none;
+  border-radius: 100px;
+  padding: 0 1rem;
+  text-align: left;
+}
+
+.subscribe-section .input-container button {
+  background: #354463;
+  width: 7rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 100px;
+  font-family: "Helevetica-Bold";
+  padding: 0 0.75rem;
+  font-size: 1rem;
+  color: #c1f7d5;
+}
+
+/* Tablet Layout */
+@media (min-width: 768px) {
   .subscribe-section {
-    max-width: 100vw;
-    min-height: 208px;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    padding: 64px max(40px, calc((100% - 1120px) / 2));
-    gap: 32px;
+    width: 100%;
+    max-width: 1024px;
   }
 
   .subscribe-section h1 {
-    max-width: 600px;
+    max-width: 28rem;
+  }
+
+  .input-container input {
+    width: 70%;
+    max-width: 1024px;
+  }
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+  .subscribe-section {
+    max-width: 100%;
+    min-height: 13rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4rem max(2.5rem, calc((100% - 1120px) / 2));
+    gap: 2rem;
+  }
+
+  .subscribe-section h1 {
+    max-width: 37.5rem;
     font-size: clamp(1.375rem, 2vw, 1.75rem);
     line-height: 1.3;
     align-self: center;
@@ -1260,21 +1284,21 @@
 
   .subscribe-section .input-container {
     flex: 1;
-    max-width: 544px;
-    gap: 24px;
+    max-width: 34rem;
+    gap: 1.5rem;
   }
 
   .subscribe-section .input-container input {
     flex: 1;
     width: 100%;
-    height: 48px;
-    padding: 0 24px;
+    height: 3rem;
+    padding: 0 1.5rem;
     font-size: 1rem;
   }
 
   .subscribe-section .input-container button {
-    width: 160px;
-    height: 48px;
+    width: 10rem;
+    height: 3rem;
     flex-shrink: 0;
   }
 }
