@@ -122,7 +122,7 @@ header {
     max-width: 100%;
     width: 100%;
     padding: 2rem clamp(2.5rem, 6vw, 7.5rem);
-    gap: 2rem;
+    gap: 3rem;
   }
 
   .header-nav {
@@ -131,7 +131,7 @@ header {
     justify-content: space-between;
     align-items: center;
     gap: 2rem;
-    max-width: 48.75rem; /* keeps title + nav grouped nicely without huge vw gaps */
+    max-width: 58rem;
   }
 
   .header-title {
@@ -139,7 +139,7 @@ header {
   }
 
   .header-nav ul {
-    gap: clamp(1.5rem, 3vw, 3rem);
+    gap: clamp(2.5rem, 9vw, 9rem);
   }
 
   .header-nav ul li,
